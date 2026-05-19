@@ -608,21 +608,24 @@ The approved `01-UI-SPEC.md` specifies Phase 1 deliverables that go beyond a min
 
 ---
 
-## Open Questions
+## Open Questions (RESOLVED)
 
-1. **Font preload woff2 path**
+1. **Font preload woff2 path** `(RESOLVED)`
    - What we know: `@fontsource` installs woff2 files in `node_modules`; Astro does not automatically copy binary assets to `public/`
    - What's unclear: Exact path of woff2 files after `npm install @fontsource/inter` — differs by package version
    - Recommendation: After npm install, run `find node_modules/@fontsource/inter -name "*.woff2" | grep 400` to find the path. Then either reference the node_modules path (works in dev but may not survive production build) or copy files to `public/fonts/`. Copying to `public/fonts/` is the safer approach.
+   - **Resolution (Plan 01-02 Task 1):** Copy woff2 files to `public/fonts/` after install — stable build path, avoids node_modules path resolution issues.
 
-2. **Vercel project name and `site` value**
+2. **Vercel project name and `site` value** `(RESOLVED)`
    - What we know: D-06 uses `*.vercel.app` subdomain; exact subdomain is assigned by Vercel at project creation
    - What's unclear: The `site` value in `astro.config.mjs` cannot be set until Vercel creates the project
    - Recommendation: Initialize Astro project without `site`, connect to Vercel, note the assigned subdomain, then add `site: 'https://[assigned-name].vercel.app'` in a follow-up commit.
+   - **Resolution (Plan 01-03 Task 3):** Defer `site` property to a follow-up commit after Vercel assigns the subdomain at first deploy.
 
-3. **`[ASSUMED]`: Astro 6 Fonts API vs @fontsource `site` field conflict**
+3. **`[ASSUMED]`: Astro 6 Fonts API vs @fontsource `site` field conflict** `(RESOLVED)`
    - The Astro 6 Fonts API is stable and preferred for new projects. The UI-SPEC locked the `@fontsource` npm package approach before Astro 6's Fonts API was considered.
    - Both work — this is not a blocker. The planner should follow the UI-SPEC's `@fontsource` approach to stay consistent with the locked design contract.
+   - **Resolution:** Follow UI-SPEC — `@fontsource/inter` and `@fontsource/syne` as locked in the design contract.
 
 ---
 

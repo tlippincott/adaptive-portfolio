@@ -195,7 +195,7 @@ Phase 1 ships stub versions of these components. Full implementation is Phase 2.
 **Stub page visual contract:** Each stub page renders:
 - Page background: `--color-surface` (`#0D0D0D`)
 - Centered content block with role slug displayed in `--text-heading` / Syne Bold
-- Subtitle in `--text-body` / Inter Regular: "This identity view is being built."
+- Subtitle in `--text-body` / Inter Regular: "This identity view is under active development."
 - No navigation, no images, no external assets beyond fonts
 
 ---

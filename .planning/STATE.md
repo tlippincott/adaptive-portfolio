@@ -3,13 +3,13 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Phase 1 context gathered
-last_updated: "2026-05-19T21:37:42.933Z"
-last_activity: 2026-05-18 — Roadmap created, ready to begin Phase 1 planning
+stopped_at: Phase 1 planned — 3 plans ready to execute
+last_updated: "2026-05-19T22:00:00.000Z"
+last_activity: 2026-05-19 — Phase 1 planned (3 plans, 3 waves), ready to execute
 progress:
   total_phases: 3
   completed_phases: 0
-  total_plans: 0
+  total_plans: 3
   completed_plans: 0
   percent: 0
 ---
@@ -26,9 +26,9 @@ See: .planning/PROJECT.md (updated 2026-05-18)
 ## Current Position
 
 Phase: 1 of 3 (Foundation)
-Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-05-18 — Roadmap created, ready to begin Phase 1 planning
+Plan: 0 of 3 in current phase
+Status: Ready to execute
+Last activity: 2026-05-19 — Phase 1 planned (3 plans, 3 waves)
 
 Progress: [░░░░░░░░░░] 0%
 
@@ -63,7 +63,7 @@ Recent decisions affecting current work:
 - Stack locked: Astro 6 + Tailwind CSS v4 + nanostores — see research/SUMMARY.md
 - Data model must be locked before any component or page work (schema-first discipline)
 - v1 scope: Software Engineer identity fully built first; remaining 3 identities in Phase 3
-- Deployment: Vercel or Netlify preferred; `astro.config.mjs` `base` setting must be correct before first deploy
+- Deployment: Vercel chosen (not Netlify); do NOT set `base` in `astro.config.mjs` for root domain deployment
 - Chooser UX: 4 role cards, minimal — must not become a friction wall
 
 ### Pending Todos
@@ -84,6 +84,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-05-19T21:37:42.926Z
-Stopped at: Phase 1 context gathered
-Resume file: .planning/phases/01-foundation/01-CONTEXT.md
+Last session: 2026-05-19T22:00:00.000Z
+Stopped at: Phase 1 planned — 3 plans ready to execute
+Resume file: .planning/phases/01-foundation/01-01-PLAN.md

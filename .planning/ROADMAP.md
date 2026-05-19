@@ -30,9 +30,20 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 3 plans
 
 Plans:
+
+**Wave 1**
 - [ ] 01-01-PLAN.md — Astro scaffold init, Tailwind v4 setup, TypeScript schema, @theme design tokens
+
+**Wave 2** *(blocked on Wave 1 completion)*
 - [ ] 01-02-PLAN.md — BaseLayout, StubPage component, [role].astro dynamic routing, index.astro redirect
+
+**Wave 3** *(blocked on Wave 2 completion)*
 - [ ] 01-03-PLAN.md — Vercel CI/CD wiring, first live deployment, astro.config.mjs site URL
+
+Cross-cutting constraints:
+- `RoleSlug` union type must be the single source of truth for all 4 role slugs — no hardcoded strings in routing
+- `@tailwindcss/vite` integration only — `@astrojs/tailwind` is deprecated and must not be used
+- Vercel deployment is a Phase 1 success criterion, not optional
 
 ### Phase 2: First Identity Live
 **Goal**: The Software Engineer identity is complete, polished, and publicly shareable — a real recruiter can evaluate this role and download the resume
