@@ -27,7 +27,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   1. Visiting `/software-engineer`, `/help-desk`, `/implementation-specialist`, and `/software-analyst` each returns a page (stub content acceptable — no 404s)
   2. The project builds without TypeScript errors — all 4 identity objects and all project entries conform to the typed schema
   3. A push to the main branch triggers an automatic deployment to Vercel or Netlify and the live URL resolves correctly
-**Plans**: TBD
+**Plans**: 3 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — Astro scaffold init, Tailwind v4 setup, TypeScript schema, @theme design tokens
+- [ ] 01-02-PLAN.md — BaseLayout, StubPage component, [role].astro dynamic routing, index.astro redirect
+- [ ] 01-03-PLAN.md — Vercel CI/CD wiring, first live deployment, astro.config.mjs site URL
 
 ### Phase 2: First Identity Live
 **Goal**: The Software Engineer identity is complete, polished, and publicly shareable — a real recruiter can evaluate this role and download the resume
@@ -63,6 +68,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/3 | Planned | - |
 | 2. First Identity Live | 0/TBD | Not started | - |
 | 3. Complete Portfolio | 0/TBD | Not started | - |
