@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-05-19T22:05:00.000Z",
+  "phase": "1",
+  "phase_name": "Foundation",
+  "phase_dir": ".planning/phases/01-foundation",
+  "plan": 0,
+  "task": 0,
+  "total_tasks": 7,
+  "status": "paused",
+  "completed_tasks": [],
+  "remaining_tasks": [
+    {"id": 1, "plan": "01-01", "name": "Astro scaffold + Tailwind v4 integration", "status": "not_started"},
+    {"id": 2, "plan": "01-01", "name": "TypeScript schema + identities/projects data + @theme design tokens", "status": "not_started"},
+    {"id": 3, "plan": "01-02", "name": "BaseLayout component + @fontsource fonts + global.css", "status": "not_started"},
+    {"id": 4, "plan": "01-02", "name": "[role].astro routing + StubPage + index.astro redirect", "status": "not_started"},
+    {"id": 5, "plan": "01-03", "name": "Git push to main (first deploy trigger)", "status": "not_started"},
+    {"id": 6, "plan": "01-03", "name": "CHECKPOINT: Connect GitHub repo to Vercel in dashboard (human action)", "status": "not_started"},
+    {"id": 7, "plan": "01-03", "name": "Set astro.config.mjs site URL + push final commit", "status": "not_started"}
+  ],
+  "blockers": [],
+  "human_actions_pending": [
+    {
+      "action": "Connect GitHub repo to Vercel at vercel.com/new — OAuth/dashboard flow, non-automatable",
+      "context": "Plan 01-03 Task 2 is a checkpoint:human-verify. Executor will pause and provide exact instructions. You need a Vercel account and the repo must be on GitHub.",
+      "blocking": true
+    }
+  ],
+  "decisions": [
+    {"decision": "Do NOT set base in astro.config.mjs", "rationale": "Root domain deployment — base prefix is for subdirectory deployments only. Setting it breaks all asset paths.", "phase": "1"},
+    {"decision": "Use npx astro add tailwind (not npm install @astrojs/tailwind)", "rationale": "@astrojs/tailwind is deprecated since Astro 5.2; astro add tailwind auto-installs @tailwindcss/vite v4", "phase": "1"},
+    {"decision": "Copy @fontsource woff2 files to public/fonts/", "rationale": "node_modules paths don't survive all build environments; public/fonts/ is stable", "phase": "1"},
+    {"decision": "Defer astro.config.mjs site property until after first Vercel deploy", "rationale": "*.vercel.app subdomain unknown until Vercel creates the project", "phase": "1"}
+  ],
+  "uncommitted_files": [],
+  "next_action": "Run /gsd:execute-phase 1 in a fresh context window to begin execution. Wave 1 is fully automated. Wave 3 will pause for the Vercel dashboard checkpoint.",
+  "context_notes": "Planning phase completed cleanly. 3 plans verified (0 blockers). Research confirmed all tech decisions. Repo is clean, all docs committed. No code exists yet — greenfield."
+}
