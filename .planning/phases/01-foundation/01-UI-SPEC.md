@@ -90,12 +90,12 @@ Exceptions:
 | Role | Size | Weight | Line Height | Font | Usage |
 |------|------|--------|-------------|------|-------|
 | Body | 16px | 400 (Regular) | 1.6 | Inter | Paragraphs, bio copy, project descriptions |
-| Label | 14px | 600 (Semibold) | 1.4 | Inter | Skill tags, section labels, nav items, metadata |
+| Label | 14px | 700 (Bold) | 1.4 | Inter | Skill tags, section labels, nav items, metadata |
 | Heading | 24px | 700 (Bold) | 1.25 | Syne | Section headings (h2, h3) |
 | Display | 48px | 700 (Bold) | 1.1 | Syne | Hero headline (h1) per identity view |
 
-**Weights used:** 400 Regular and 700 Bold only. Semibold (600) used only for Inter Label.
-No other weights loaded — each additional weight is a separate font file and a CLS risk.
+**Weights used:** 400 Regular and 700 Bold only. Two weights total — each additional weight
+is a separate font file and a CLS risk.
 
 **Mobile type scale (375px breakpoint):**
 - Display: 32px (scales down from 48px)
@@ -277,7 +277,7 @@ No component registry in use. All components are custom `.astro` files. No vetti
 
 1. **Font setup:** Install `@fontsource/inter` and `@fontsource/syne` as npm packages.
    Import only the weights needed:
-   - Inter: weight 400 and 600 only (`@fontsource/inter/400.css`, `/600.css`)
+   - Inter: weight 400 only (`@fontsource/inter/400.css`)
    - Syne: weight 700 only (`@fontsource/syne/700.css`)
    Import these in `BaseLayout.astro` frontmatter, not in `global.css`.
 
