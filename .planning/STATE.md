@@ -1,0 +1,71 @@
+# Project State
+
+## Project Reference
+
+See: .planning/PROJECT.md (updated 2026-05-18)
+
+**Core value:** A single portfolio that speaks directly to each recruiter's specific hiring context — the same professional history positioned for four distinct roles.
+**Current focus:** Phase 1 — Foundation
+
+## Current Position
+
+Phase: 1 of 3 (Foundation)
+Plan: 0 of TBD in current phase
+Status: Ready to plan
+Last activity: 2026-05-18 — Roadmap created, ready to begin Phase 1 planning
+
+Progress: [░░░░░░░░░░] 0%
+
+## Performance Metrics
+
+**Velocity:**
+- Total plans completed: 0
+- Average duration: —
+- Total execution time: 0 hours
+
+**By Phase:**
+
+| Phase | Plans | Total | Avg/Plan |
+|-------|-------|-------|----------|
+| - | - | - | - |
+
+**Recent Trend:**
+- Last 5 plans: —
+- Trend: —
+
+*Updated after each plan completion*
+
+## Accumulated Context
+
+### Decisions
+
+Decisions are logged in PROJECT.md Key Decisions table.
+Recent decisions affecting current work:
+
+- Stack locked: Astro 6 + Tailwind CSS v4 + nanostores — see research/SUMMARY.md
+- Data model must be locked before any component or page work (schema-first discipline)
+- v1 scope: Software Engineer identity fully built first; remaining 3 identities in Phase 3
+- Deployment: Vercel or Netlify preferred; `astro.config.mjs` `base` setting must be correct before first deploy
+- Chooser UX: 4 role cards, minimal — must not become a friction wall
+
+### Pending Todos
+
+None yet.
+
+### Blockers/Concerns
+
+- Resume PDFs (4 tailored files) must exist before Phase 2 and Phase 3 can ship — parallel track to development
+- Visual design direction ("bold and distinctive") needs a concrete palette decision before Phase 2 begins
+- Chooser card copy and role labels should be tested with outsiders before Phase 3 is declared complete
+
+## Deferred Items
+
+| Category | Item | Status | Deferred At |
+|----------|------|--------|-------------|
+| *(none)* | | | |
+
+## Session Continuity
+
+Last session: 2026-05-18
+Stopped at: Roadmap created — Phase 1 ready to plan
+Resume file: None
