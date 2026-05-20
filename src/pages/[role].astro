@@ -1,0 +1,21 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { identities } from '../data/identities.ts';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StubPage from '../components/StubPage.astro';
+
+export const getStaticPaths = (async () => {
+  return identities.map((identity) => ({
+    params: { role: identity.slug },
+    props: { identity },
+  }));
+}) satisfies GetStaticPaths;
+
+const { identity } = Astro.props;
+const title = `Terry Lippincott — ${identity.displayName}`;
+const description = `Portfolio for Terry Lippincott, ${identity.displayName}. View skills, projects, and resume.`;
+---
+
+<BaseLayout title={title} description={description}>
+  <StubPage identity={identity} />
+</BaseLayout>
