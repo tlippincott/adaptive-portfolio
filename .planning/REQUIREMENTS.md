@@ -10,7 +10,7 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Identity System
 
 - [ ] **IDEN-01**: Visitor can select a professional role from a landing page identity chooser (Help Desk, Implementation Specialist, Software Engineer, Software Analyst)
-- [ ] **IDEN-02**: Each role has a dedicated stable URL (`/software-engineer`, `/help-desk`, `/implementation-specialist`, `/software-analyst`) — linkable directly from a resume
+- [x] **IDEN-02**: Each role has a dedicated stable URL (`/software-engineer`, `/help-desk`, `/implementation-specialist`, `/software-analyst`) — linkable directly from a resume
 - [ ] **IDEN-03**: Each role view shows a tailored hero section with role-specific headline and positioning narrative
 
 ### Skills
@@ -21,7 +21,7 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Projects
 
 - [ ] **PROJ-01**: Each role view shows project cards framed with role-appropriate language, context, and impact
-- [ ] **PROJ-02**: Project data is structured as a shared data model with extensible per-role framing fields (easily modifiable if card structure changes)
+- [x] **PROJ-02**: Project data is structured as a shared data model with extensible per-role framing fields (easily modifiable if card structure changes)
 
 ### Resume
 
@@ -75,12 +75,12 @@ Which phases cover which requirements. Updated during roadmap creation.
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | IDEN-01 | Phase 3 | Pending |
-| IDEN-02 | Phase 1 | Pending |
+| IDEN-02 | Phase 1 | Complete |
 | IDEN-03 | Phase 2 | Pending |
 | SKIL-01 | Phase 2 | Pending |
 | SKIL-02 | Phase 2 | Pending |
 | PROJ-01 | Phase 2 | Pending |
-| PROJ-02 | Phase 1 | Pending |
+| PROJ-02 | Phase 1 | Complete |
 | RESU-01 | Phase 2 | Pending |
 | RESU-02 | Phase 2 | Pending |
 | DSGN-01 | Phase 2 | Pending |

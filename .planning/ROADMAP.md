@@ -12,7 +12,7 @@ Three phases deliver a static multi-identity portfolio site from bare scaffold t
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - Astro scaffold, TypeScript data schema, all 4 role routes as stubs, Vercel/Netlify CI/CD wired
+- [x] **Phase 1: Foundation** - Astro scaffold, TypeScript data schema, all 4 role routes as stubs, Vercel/Netlify CI/CD wired (completed 2026-05-20)
 - [ ] **Phase 2: First Identity Live** - Software Engineer identity fully built with real content, design system established, publicly shareable URL
 - [ ] **Phase 3: Complete Portfolio** - Identity chooser landing page + remaining 3 identities filled in, site production-ready
 
@@ -38,7 +38,7 @@ Plans:
 - [x] 01-02-PLAN.md — BaseLayout, StubPage component, [role].astro dynamic routing, index.astro redirect
 
 **Wave 3** *(blocked on Wave 2 completion)*
-- [ ] 01-03-PLAN.md — Vercel CI/CD wiring, first live deployment, astro.config.mjs site URL
+- [x] 01-03-PLAN.md — Vercel CI/CD wiring, first live deployment, astro.config.mjs site URL
 
 Cross-cutting constraints:
 - `RoleSlug` union type must be the single source of truth for all 4 role slugs — no hardcoded strings in routing
@@ -79,6 +79,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 2/3 | In Progress|  |
+| 1. Foundation | 3/3 | Complete   | 2026-05-20 |
 | 2. First Identity Live | 0/TBD | Not started | - |
 | 3. Complete Portfolio | 0/TBD | Not started | - |
