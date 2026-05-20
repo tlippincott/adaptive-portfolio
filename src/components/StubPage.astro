@@ -1,0 +1,20 @@
+---
+import type { Identity } from '../types/index.ts';
+
+interface Props {
+  identity: Identity;
+}
+
+const { identity } = Astro.props;
+---
+
+<div class="flex min-h-screen items-center justify-center">
+  <div class="text-center">
+    <h1 class="font-display text-heading text-text-primary leading-heading">
+      {identity.displayName}
+    </h1>
+    <p class="font-body text-body text-text-secondary leading-body mt-4">
+      This identity view is under active development.
+    </p>
+  </div>
+</div>
