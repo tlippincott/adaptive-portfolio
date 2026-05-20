@@ -32,7 +32,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 Plans:
 
 **Wave 1**
-- [ ] 01-01-PLAN.md — Astro scaffold init, Tailwind v4 setup, TypeScript schema, @theme design tokens
+- [x] 01-01-PLAN.md — Astro scaffold init, Tailwind v4 setup, TypeScript schema, @theme design tokens
 
 **Wave 2** *(blocked on Wave 1 completion)*
 - [ ] 01-02-PLAN.md — BaseLayout, StubPage component, [role].astro dynamic routing, index.astro redirect
@@ -79,6 +79,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/3 | Planned | - |
+| 1. Foundation | 1/3 | In Progress|  |
 | 2. First Identity Live | 0/TBD | Not started | - |
 | 3. Complete Portfolio | 0/TBD | Not started | - |
