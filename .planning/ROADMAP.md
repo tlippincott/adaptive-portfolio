@@ -35,7 +35,7 @@ Plans:
 - [x] 01-01-PLAN.md — Astro scaffold init, Tailwind v4 setup, TypeScript schema, @theme design tokens
 
 **Wave 2** *(blocked on Wave 1 completion)*
-- [ ] 01-02-PLAN.md — BaseLayout, StubPage component, [role].astro dynamic routing, index.astro redirect
+- [x] 01-02-PLAN.md — BaseLayout, StubPage component, [role].astro dynamic routing, index.astro redirect
 
 **Wave 3** *(blocked on Wave 2 completion)*
 - [ ] 01-03-PLAN.md — Vercel CI/CD wiring, first live deployment, astro.config.mjs site URL
@@ -79,6 +79,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 1/3 | In Progress|  |
+| 1. Foundation | 2/3 | In Progress|  |
 | 2. First Identity Live | 0/TBD | Not started | - |
 | 3. Complete Portfolio | 0/TBD | Not started | - |
